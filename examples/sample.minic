@@ -1,0 +1,11 @@
+// MiniC 合法示例：变量定义、赋值、算术运算、if 分支与 while 循环
+int a;
+int b;
+a = 100;
+b = a + 20 * 5;
+if (a > b) {
+    print(a);
+}
+while (b < 1000) {
+    b = b - 1;
+}

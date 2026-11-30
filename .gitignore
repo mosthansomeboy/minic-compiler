@@ -1,0 +1,10 @@
+# IDE / 临时
+.idea/
+*.iml
+.vscode/
+__MACOSX/
+__pycache__/
+*.pyc
+# 构建产物
+dist/
+node_modules/
